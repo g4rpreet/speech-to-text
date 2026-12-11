@@ -1,7 +1,7 @@
 # main.py
 # Entry point of the application. Run this file to start the app.
 # Final version: sidebar navigation + all pages.
-
+import streamlit as st
 import config
 from modules import settings_manager
 from ui.about_page import AboutPage
