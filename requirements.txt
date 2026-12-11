@@ -1,4 +1,4 @@
-customtkinter==5.2.2
+streamlit
 SpeechRecognition==3.10.4
-PyAudio
+
 setuptools
